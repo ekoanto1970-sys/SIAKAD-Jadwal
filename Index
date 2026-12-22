@@ -46,7 +46,7 @@
     <h1>SIAKAD-Jadwal</h1>
     <p>Mengalihkan ke halaman jadwal...</p>
     <p>
-      <a href="https://script.google.com/macros/s/AKfycbyc8CqItm88jkx7yaw4j4WOc47qOheJA6JmdEoqAAMiAJFQPl-O2YYvUyvs2fNt7qG4/exec">
+      <a href="https://script.google.com/macros/s/AKfycbzCFiVQyaFT-42L6lBUtH78Yx84C0jk-eF9BGy6vJT724-BHxH_dbOHr9MBs4GtzhEC/exec">
         Buka sekarang jika tidak teralihkan
       </a>
     </p>
@@ -54,7 +54,7 @@
 
   <script>
     window.location.replace(
-      "https://script.google.com/macros/s/AKfycbyc8CqItm88jkx7yaw4j4WOc47qOheJA6JmdEoqAAMiAJFQPl-O2YYvUyvs2fNt7qG4/exec"
+      "https://script.google.com/macros/s/AKfycbzCFiVQyaFT-42L6lBUtH78Yx84C0jk-eF9BGy6vJT724-BHxH_dbOHr9MBs4GtzhEC/exec"
     );
   </script>
 </body>
